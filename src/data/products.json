@@ -1,0 +1,179 @@
+
+[
+  {
+    "id": 1,
+    "name": "iPhone 16 Pro Max",
+    "brand": "Apple",
+    "category": "Mobile",
+    "price": 450000,
+    "description": "Premium Apple smartphone with an advanced camera and powerful performance.",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600",
+    "specifications": {
+      "Display": "6.9 inch OLED",
+      "Storage": "256GB",
+      "Camera": "48MP",
+      "Battery": "4685 mAh"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S25 Ultra",
+    "brand": "Samsung",
+    "category": "Mobile",
+    "price": 420000,
+    "description": "Samsung flagship smartphone with an excellent display and camera.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600",
+    "specifications": {
+      "Display": "6.9 inch AMOLED",
+      "Storage": "256GB",
+      "Camera": "200MP",
+      "Battery": "5000 mAh"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Vivo V40",
+    "brand": "Vivo",
+    "category": "Mobile",
+    "price": 115000,
+    "description": "Stylish Vivo smartphone with excellent portrait photography.",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600",
+    "specifications": {
+      "Display": "6.78 inch AMOLED",
+      "Storage": "256GB",
+      "Camera": "50MP",
+      "Battery": "5500 mAh"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Redmi Note 14 Pro",
+    "brand": "Xiaomi",
+    "category": "Mobile",
+    "price": 85000,
+    "description": "Affordable smartphone with a beautiful display and reliable performance.",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600",
+    "specifications": {
+      "Display": "6.67 inch AMOLED",
+      "Storage": "256GB",
+      "Camera": "200MP",
+      "Battery": "5110 mAh"
+    }
+  },
+  {
+    "id": 5,
+    "name": "MacBook Air M4",
+    "brand": "Apple",
+    "category": "Laptop",
+    "price": 350000,
+    "description": "Lightweight Apple laptop for productivity and everyday work.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600",
+    "specifications": {
+      "Processor": "Apple M4",
+      "RAM": "16GB",
+      "Storage": "256GB SSD",
+      "Display": "13.6 inch"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Dell XPS 15",
+    "brand": "Dell",
+    "category": "Laptop",
+    "price": 420000,
+    "description": "Premium Dell laptop with a powerful processor and modern design.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
+    "specifications": {
+      "Processor": "Intel Core i7",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Display": "15.6 inch"
+    }
+  },
+  {
+    "id": 7,
+    "name": "HP Pavilion 15",
+    "brand": "HP",
+    "category": "Laptop",
+    "price": 210000,
+    "description": "HP laptop suitable for students and office productivity.",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600",
+    "specifications": {
+      "Processor": "Intel Core i5",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Display": "15.6 inch"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Lenovo ThinkPad X1",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "price": 290000,
+    "description": "Professional Lenovo laptop with a comfortable keyboard.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
+    "specifications": {
+      "Processor": "Intel Core i7",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Display": "14 inch"
+    }
+  },
+  {
+    "id": 9,
+    "name": "AirPods Pro",
+    "brand": "Apple",
+    "category": "Accessories",
+    "price": 65000,
+    "description": "Wireless earbuds with active noise cancellation.",
+    "image": "https://images.unsplash.com/photo-1603351154351-5e2d0600bb77?w=600",
+    "specifications": {
+      "Type": "Wireless Earbuds",
+      "Connectivity": "Bluetooth",
+      "Feature": "Noise Cancellation"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Galaxy Buds",
+    "brand": "Samsung",
+    "category": "Accessories",
+    "price": 35000,
+    "description": "Comfortable wireless earbuds with quality sound.",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600",
+    "specifications": {
+      "Type": "Wireless Earbuds",
+      "Connectivity": "Bluetooth",
+      "Feature": "Wireless Audio"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Dell Wireless Mouse",
+    "brand": "Dell",
+    "category": "Accessories",
+    "price": 5500,
+    "description": "Wireless mouse designed for comfortable daily use.",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
+    "specifications": {
+      "Type": "Wireless Mouse",
+      "Connectivity": "USB Receiver",
+      "DPI": "1600"
+    }
+  },
+  {
+    "id": 12,
+    "name": "HP Wireless Keyboard",
+    "brand": "HP",
+    "category": "Accessories",
+    "price": 7500,
+    "description": "Modern wireless keyboard for computers and laptops.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",
+    "specifications": {
+      "Type": "Wireless Keyboard",
+      "Connectivity": "USB Receiver",
+      "Layout": "Full Size"
+    }
+  }
+]
